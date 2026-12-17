@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <img src="public/Sam_Investment_Logo.jpeg" alt="SAM Investment — Growing Wealth, Building Trust" width="420" />
+</p>
 
-## Getting Started
+# SAM Investment
 
-First, run the development server:
+The official website of **SAM Investment**, a financial advisory practice based in Borivali, Mumbai.
+It introduces the firm, its services and planning approach, and gives visitors interactive
+calculators to see how their money could grow over time.
+
+## What's on the site
+
+- **Home** — introduction and a link to explore mutual fund services on FundzBazar.
+- **About** — the firm's vision, mission, promise and values (integrity, client first,
+  transparency, long-term focus).
+- **Services** — mutual fund guidance, SIP planning, retirement planning, equity investments,
+  portfolio review, wealth management, SIF / PMS / AIF, fixed deposits and loans.
+- **SIP calculator** — future value of a monthly SIP with monthly compounding, an
+  invested-vs-gains breakdown, and an inflation-adjusted comparison with keeping the money idle.
+- **Lumpsum calculator** — growth of a one-time investment with annual compounding, plus the
+  same inflation comparison.
+- **FD vs Mutual Fund** — side-by-side growth of a fixed deposit (compounded quarterly) and a
+  mutual fund, for both lumpsum and SIP investing.
+- **Our approach** — a six-step planning process: set goals, assess finances, know your risk
+  profile, build an investment mix, plan for contingencies, review and rebalance.
+- **Contact** — enquiry form, phone and WhatsApp details.
+
+The calculator graphs are plotted month by month and show the amount invested as a dotted line,
+so the gap above it is the effect of compounding. All figures are illustrations based on
+assumed returns, not guaranteed results.
+
+## Tech stack
+
+- [Next.js](https://nextjs.org) (App Router) with React
+- [Tailwind CSS](https://tailwindcss.com) for styling
+- [GSAP](https://gsap.com) for scroll animations
+- [Lucide](https://lucide.dev) icons
+
+## Running locally
+
+Requires Node.js 20.9 or later.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). For a production build:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project structure
 
-## Learn More
+```
+app/
+  layout.tsx        Root layout, metadata and navbar
+  page.tsx          Landing page that assembles the sections
+  favicon.ico       Browser tab icon (SAM logo)
+  icon.png          App icon (SAM logo)
+  apple-icon.png    iOS home-screen icon (SAM logo)
+component/
+  Navbar.jsx, Footer.jsx
+  landing/          One file per page section, including the three calculators
+public/
+  Sam_Investment_Logo.jpeg
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The site is designed to be deployed on [Vercel](https://vercel.com): import the GitHub
+repository, deploy, then add the custom domain under **Settings → Domains**.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Disclaimer
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Mutual fund investments are subject to market risks. Read all scheme-related documents
+carefully. Content on this website is for general information only and is not investment advice.
