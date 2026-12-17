@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "component/landing/HeroSection.jsx", "component/landing/ServicesSection.jsx", "component/landing/LumpSumpCalculator.jsx", "component/landing/ProcessSection.jsx"  ],
   "exclude": ["node_modules"]
 }
